@@ -25,4 +25,8 @@ backend.tf
 backend.tf.json
 
 # Keep app directory tracked
-!app/
+!app/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+.env
